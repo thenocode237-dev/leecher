@@ -10,13 +10,12 @@ WORKDIR /app
 
 # Dépendances système, en un seul layer, sans paquets recommandés, cache nettoyé.
 #   aria2  : téléchargement torrent / magnet / lien direct (indispensable)
-#   ffmpeg : miniatures vidéo et découpage (gros paquet, retirable si inutile)
 #   rclone : envoi vers le cloud (/gleech, /tleech)
 #   unzip  : décompression .zip
+# Note : ffmpeg n'est pas installé -> pas de miniatures vidéo ni de découpage par durée.
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
         aria2 \
-        ffmpeg \
         rclone \
         unzip \
     && rm -rf /var/lib/apt/lists/*
