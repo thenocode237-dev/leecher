@@ -1,0 +1,128 @@
+{
+  "_": "Message",
+  "id": 173,
+  "from_user": {
+    "_": "User",
+    "id": 512931543,
+    "is_self": false,
+    "is_contact": false,
+    "is_mutual_contact": false,
+    "is_deleted": false,
+    "is_bot": false,
+    "is_verified": false,
+    "is_restricted": false,
+    "is_scam": false,
+    "is_fake": false,
+    "is_support": false,
+    "is_premium": false,
+    "first_name": "Cloud Master",
+    "status": "UserStatus.RECENTLY",
+    "username": "TheCloudMaster",
+    "language_code": "fr",
+    "dc_id": 4,
+    "photo": {
+      "_": "ChatPhoto",
+      "small_file_id": "AQADBAADwacxG9e2kh4AEAIAA9e2kh4ABN3ci1JJSXvbAAQeBA",
+      "small_photo_unique_id": "AgADwacxG9e2kh4",
+      "big_file_id": "AQADBAADwacxG9e2kh4AEAMAA9e2kh4ABN3ci1JJSXvbAAQeBA",
+      "big_photo_unique_id": "AgADwacxG9e2kh4"
+    }
+  },
+  "date": "2023-02-28 19:47:17",
+  "chat": {
+    "_": "Chat",
+    "id": -906098011,
+    "type": "ChatType.GROUP",
+    "is_creator": false,
+    "title": "Torrent Leech World",
+    "has_protected_content": false,
+    "members_count": 2,
+    "permissions": {
+      "_": "ChatPermissions",
+      "can_send_messages": true,
+      "can_send_media_messages": true,
+      "can_send_other_messages": true,
+      "can_send_polls": true,
+      "can_add_web_page_previews": true,
+      "can_change_info": true,
+      "can_invite_users": true,
+      "can_pin_messages": true
+    }
+  },
+  "reply_to_message_id": 14,
+  "reply_to_message": {
+    "_": "Message",
+    "id": 14,
+    "from_user": {
+      "_": "User",
+      "id": 512931543,
+      "is_self": false,
+      "is_contact": false,
+      "is_mutual_contact": false,
+      "is_deleted": false,
+      "is_bot": false,
+      "is_verified": false,
+      "is_restricted": false,
+      "is_scam": false,
+      "is_fake": false,
+      "is_support": false,
+      "is_premium": false,
+      "first_name": "Cloud Master",
+      "status": "UserStatus.RECENTLY",
+      "username": "TheCloudMaster",
+      "language_code": "fr",
+      "dc_id": 4,
+      "photo": {
+        "_": "ChatPhoto",
+        "small_file_id": "AQADBAADwacxG9e2kh4AEAIAA9e2kh4ABN3ci1JJSXvbAAQeBA",
+        "small_photo_unique_id": "AgADwacxG9e2kh4",
+        "big_file_id": "AQADBAADwacxG9e2kh4AEAMAA9e2kh4ABN3ci1JJSXvbAAQeBA",
+        "big_photo_unique_id": "AgADwacxG9e2kh4"
+      }
+    },
+    "date": "2023-02-28 15:33:30",
+    "chat": {
+      "_": "Chat",
+      "id": -906098011,
+      "type": "ChatType.GROUP",
+      "is_creator": false,
+      "title": "Torrent Leech World",
+      "has_protected_content": false,
+      "members_count": 2,
+      "permissions": {
+        "_": "ChatPermissions",
+        "can_send_messages": true,
+        "can_send_media_messages": true,
+        "can_send_other_messages": true,
+        "can_send_polls": true,
+        "can_add_web_page_previews": true,
+        "can_change_info": true,
+        "can_invite_users": true,
+        "can_pin_messages": true
+      }
+    },
+    "mentioned": false,
+    "scheduled": false,
+    "from_scheduled": false,
+    "has_protected_content": false,
+    "text": "magnet:?xt=urn:btih:D7DYKF2WCTOTQ3FOPVHTS4QXZIEMWDFT&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://explodie.org:6969/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://ipv4.tracker.harry.lu:80/announce&tr=udp://9.rarbg.to:2740/announce&tr=udp://9.rarbg.com:2770/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=http://tracker.bt4g.com:2095/announce&tr=udp://www.torrent.eu.org:451/announce&tr=udp://retracker.lanta-net.ru:2710/announce&tr=udp://tracker.cyberia.is:6969/announce&tr=udp://bt1.archive.org:6969/announce&tr=udp://movies.zsw.ca:6969/announce&tr=http://atrack.pow7.com/announce&tr=http://open.acgtracker.com:1096/announce&tr=udp://tracker.tiny-vps.com:6969/announce&tr=http://tracker.bittor.pw:1337/announce",
+    "outgoing": false
+  },
+  "mentioned": false,
+  "scheduled": false,
+  "from_scheduled": false,
+  "has_protected_content": false,
+  "text": "/leech2file",
+  "entities": [
+    {
+      "_": "MessageEntity",
+      "type": "MessageEntityType.BOT_COMMAND",
+      "offset": 0,
+      "length": 11
+    }
+  ],
+  "outgoing": false,
+  "command": [
+    "leech2file"
+  ]
+}

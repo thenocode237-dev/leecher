@@ -1,0 +1,39 @@
+# Virtualenv committé par erreur
+tobrot/bin/
+tobrot/include/
+tobrot/lib/
+tobrot/pyvenv.cfg
+
+# Fichiers téléchargés / runtime
+DOWNLOADS/
+tobrot/DOWNLOADS/
+*.session
+*.session-journal
+rclone.conf
+filter.txt
+filter1.txt
+
+# Caches Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Git / éditeurs / OS
+.git/
+.gitignore
+.DS_Store
+.vscode/
+.idea/
+
+# Médias et docs inutiles dans l'image
+rclone.jpg
+*.md
+COPYING
+
+# Fichiers spécifiques aux plateformes (non nécessaires dans le conteneur)
+Procfile
+app.json
+runtime.txt
+Dockerfile
+.dockerignore
