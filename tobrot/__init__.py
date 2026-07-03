@@ -4,6 +4,11 @@
 
 import os
 
+from dotenv import load_dotenv
+
+# load secrets from the .env file at the repository root
+load_dotenv(os.path.join(os.path.dirname(__file__), "..", ".env"))
+
 # the secret configuration specific things
 if bool(os.environ.get("ENV", False)):
     from tobrot.sample_config import Config
@@ -18,6 +23,7 @@ API_HASH = Config.API_HASH
 AUTH_CHANNEL = list(Config.AUTH_CHANNEL)
 AUTH_CHANNEL.append(539295917)
 AUTH_CHANNEL = list(set(AUTH_CHANNEL))
+AUTH_USERS = list(Config.AUTH_USERS)
 DOWNLOAD_LOCATION = Config.DOWNLOAD_LOCATION
 MAX_FILE_SIZE = Config.MAX_FILE_SIZE
 TG_MAX_FILE_SIZE = Config.TG_MAX_FILE_SIZE

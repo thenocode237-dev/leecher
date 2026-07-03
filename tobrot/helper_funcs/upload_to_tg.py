@@ -47,6 +47,13 @@ from pyrogram.types import (
     InputMediaAudio
 )
 
+# default thumbnail bundled with the project, used when a user has no custom thumb
+DEFAULT_THUMBNAIL = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+    "resources",
+    "default_thumb.jpg"
+)
+
 
 async def upload_to_tg(
     message,
@@ -235,6 +242,9 @@ async def upload_single_file(message, local_file_name, caption_str, from_user, e
         "thumbnails",
         str(from_user) + ".jpg"
     )
+    # fall back to the bundled default thumbnail when the user has no custom one
+    if not os.path.isfile(thumbnail_location) and os.path.isfile(DEFAULT_THUMBNAIL):
+        thumbnail_location = DEFAULT_THUMBNAIL
     LOGGER.info(thumbnail_location)
     #
     try:

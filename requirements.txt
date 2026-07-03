@@ -1,5 +1,6 @@
 aiohttp
 aria2p
+python-dotenv
 hachoir
 Pillow
 pySmartDL

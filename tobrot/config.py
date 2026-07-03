@@ -2,13 +2,15 @@ import os
 
 class Config(object):
     # get a token from @BotFather
-    TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "7442415604:AAGBWFbFXGA665GWhTL8vUIB96SapFCxMiU")
+    TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "")
     # The Telegram API things
-    APP_ID = int(os.environ.get("APP_ID", "28202893"))
-    API_HASH = os.environ.get("API_HASH", '691dbf9dfe1c2eb4ee04be1f5038d1b2')
+    APP_ID = int(os.environ.get("APP_ID", "0"))
+    API_HASH = os.environ.get("API_HASH", "")
     # Get these values from my.telegram.org
     # to store the channel ID who are authorized to use the bot
-    AUTH_CHANNEL = set(int(x) for x in os.environ.get("AUTH_CHANNEL", "-5232353635").split())
+    AUTH_CHANNEL = set(int(x) for x in os.environ.get("AUTH_CHANNEL", "").split())
+    # Telegram user ids allowed to use the bot (space separated). Empty = nobody.
+    AUTH_USERS = set(int(x) for x in os.environ.get("AUTH_USERS", "").split())
     # the download location, where the HTTP Server runs
     DOWNLOAD_LOCATION = "/app/DOWNLOADS"
     # Telegram maximum file upload size

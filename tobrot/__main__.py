@@ -23,6 +23,7 @@ from tobrot import (
     APP_ID,
     API_HASH,
     AUTH_CHANNEL,
+    AUTH_USERS,
     LEECH_COMMAND,
     YTDL_COMMAND,
     GLEECH_COMMAND,
@@ -70,55 +71,55 @@ if __name__ == "__main__" :
     #
     incoming_message_handler = MessageHandler(
         incoming_message_f,
-        filters=filters.command([f"{LEECH_COMMAND}"]) #& filters.chat(chats=AUTH_CHANNEL)
+        filters=filters.command([f"{LEECH_COMMAND}"]) & filters.user(AUTH_USERS)
     )
     app.add_handler(incoming_message_handler)
     #
     incoming_gdrive_message_handler = MessageHandler(
         incoming_gdrive_message_f,
-        filters=filters.command([f"{GLEECH_COMMAND}"]) #& filters.chat(chats=AUTH_CHANNEL)
+        filters=filters.command([f"{GLEECH_COMMAND}"]) & filters.user(AUTH_USERS)
     )
     app.add_handler(incoming_gdrive_message_handler)
     #
     incoming_telegram_download_handler = MessageHandler(
         down_load_media_f,
-        filters=filters.command([f"{TELEGRAM_LEECH_COMMAND_G}"]) #& filters.chat(chats=AUTH_CHANNEL)
+        filters=filters.command([f"{TELEGRAM_LEECH_COMMAND_G}"]) & filters.user(AUTH_USERS)
     )
     app.add_handler(incoming_telegram_download_handler)
     #
     incoming_purge_message_handler = MessageHandler(
         incoming_purge_message_f,
-        filters=filters.command(["purge"]) #& filters.chat(chats=AUTH_CHANNEL)
+        filters=filters.command(["purge"]) & filters.user(AUTH_USERS)
     )
     app.add_handler(incoming_purge_message_handler)
     #
     incoming_size_checker_handler = MessageHandler(
         check_size_g,
-        filters=filters.command([f"{GET_SIZE_G}"]) #& filters.chat(chats=AUTH_CHANNEL)
+        filters=filters.command([f"{GET_SIZE_G}"]) & filters.user(AUTH_USERS)
     )
     app.add_handler(incoming_size_checker_handler)
     #
     incoming_youtube_dl_handler = MessageHandler(
         incoming_youtube_dl_f,
-        filters=filters.command([f"{YTDL_COMMAND}"]) #& filters.chat(chats=AUTH_CHANNEL)
+        filters=filters.command([f"{YTDL_COMMAND}"]) & filters.user(AUTH_USERS)
     )
     app.add_handler(incoming_youtube_dl_handler)
     #
     status_message_handler = MessageHandler(
         status_message_f,
-        filters=filters.command([f"{STATUS_COMMAND}"]) #& filters.chat(chats=AUTH_CHANNEL)
+        filters=filters.command([f"{STATUS_COMMAND}"]) & filters.user(AUTH_USERS)
     )
     app.add_handler(status_message_handler)
     #
     cancel_message_handler = MessageHandler(
         cancel_message_f,
-        filters=filters.command([f"{CANCEL_COMMAND_G}"]) #& filters.chat(chats=AUTH_CHANNEL)
+        filters=filters.command([f"{CANCEL_COMMAND_G}"]) & filters.user(AUTH_USERS)
     )
     app.add_handler(cancel_message_handler)
     #
     exec_message_handler = MessageHandler(
         exec_message_f,
-        filters=filters.command(["exec"]) #& filters.chat(chats=AUTH_CHANNEL)
+        filters=filters.command(["exec"]) & filters.user(AUTH_USERS)
     )
     app.add_handler(exec_message_handler)
     #
@@ -132,19 +133,19 @@ if __name__ == "__main__" :
     #
     rename_message_handler = MessageHandler(
         rename_message_f,
-        filters=filters.command(["rename"]) #& filters.chat(chats=AUTH_CHANNEL)
+        filters=filters.command(["rename"]) & filters.user(AUTH_USERS)
     )
     app.add_handler(rename_message_handler)
     #
     upload_document_handler = MessageHandler(
         upload_document_f,
-        filters=filters.command(["upload"]) #& filters.chat(chats=AUTH_CHANNEL)
+        filters=filters.command(["upload"]) & filters.user(AUTH_USERS)
     )
     app.add_handler(upload_document_handler)
 
     help_text_handler = MessageHandler(
         help_message_f,
-        filters=filters.command(["help"]) #& filters.chat(chats=AUTH_CHANNEL)
+        filters=filters.command(["help"]) & filters.user(AUTH_USERS)
     )
     app.add_handler(help_text_handler)
     #
@@ -165,19 +166,20 @@ if __name__ == "__main__" :
     #
 
     call_back_button_handler = CallbackQueryHandler(
-        button
+        button,
+        filters=filters.user(AUTH_USERS)
     )
     app.add_handler(call_back_button_handler)
     #
     save_thumb_nail_handler = MessageHandler(
         save_thumb_nail,
-        filters=filters.command([f"{SAVE_THUMBNAIL}"]) #& filters.chat(chats=AUTH_CHANNEL)
+        filters=filters.command([f"{SAVE_THUMBNAIL}"]) & filters.user(AUTH_USERS)
     )
     app.add_handler(save_thumb_nail_handler)
     #
     clear_thumb_nail_handler = MessageHandler(
         clear_thumb_nail,
-        filters=filters.command([f"{CLEAR_THUMBNAIL}"]) #& filters.chat(chats=AUTH_CHANNEL)
+        filters=filters.command([f"{CLEAR_THUMBNAIL}"]) & filters.user(AUTH_USERS)
     )
     app.add_handler(clear_thumb_nail_handler)
     #
